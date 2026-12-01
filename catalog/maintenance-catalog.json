@@ -459,7 +459,7 @@
       "makerId": "mvm",
       "models": [{ "id": "tiggo7", "nameFa": "چری تیگو ۷" }],
       "confidence": "official",
-      "sourceFa": "دفترچه راهنمای تیگو ۷ مدیران خودرو",
+      "sourceFa": "دفترچه راهنمای تیگو ۷ مدیران خودرو؛ روغن گیربکس DCT و زنجیر تایم سرویس دوره‌ای ندارن",
       "items": [
         { "partId": "engine_oil", "action": "replace", "normal": { "km": 10000, "months": 12 }, "noteFa": "سرویس‌های مدیران خودرو هر ۱۰۰۰۰ کیلومتر یا سالی یک بار" },
         { "partId": "air_filter", "action": "replace", "normal": { "km": 10000 } },
@@ -468,9 +468,7 @@
         { "partId": "spark_plugs", "action": "replace", "normal": { "km": 20000 } },
         { "partId": "brake_fluid", "action": "replace", "normal": { "km": 50000, "months": 24 } },
         { "partId": "coolant", "action": "replace", "normal": { "km": 40000, "months": 24 } },
-        { "partId": "power_steering_fluid", "action": "replace", "normal": { "km": 40000, "months": 24 } },
-        { "partId": "automatic_gearbox_oil", "action": "inspect", "normal": { "km": 10000 }, "noteFa": "روغن گیربکس DCT تعویض دوره‌ای نداره؛ فقط نشتی بازدید بشه" },
-        { "partId": "timing_chain", "action": "inspect", "normal": { "km": 10000 }, "noteFa": "زنجیر تایم سرویس نمی‌خواد" }
+        { "partId": "power_steering_fluid", "action": "replace", "normal": { "km": 40000, "months": 24 } }
       ]
     },
     {
