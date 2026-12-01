@@ -65,7 +65,7 @@ export const catalogSchema = z
           .object({
             id: z.string().min(1),
             nameFa: z.string().min(1),
-            roadsidePhone: z.string().regex(/^\d{3,8}$/),
+            roadsidePhone: z.string().regex(/^\d{3,11}$/),
           })
           .strict(),
       )

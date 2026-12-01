@@ -1,7 +1,8 @@
 # Editing the maintenance catalog
 
 `catalog/maintenance-catalog.json` holds replacement and inspection intervals
-for Iranian-made cars (Iran Khodro, SAIPA, Pars Khodro, Zamyad).
+for cars sold new in Iran (Iran Khodro, SAIPA, Pars Khodro, Zamyad, MVM,
+Bahman).
 
 ## Structure
 
